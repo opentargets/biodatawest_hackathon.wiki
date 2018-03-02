@@ -1,16 +1,13 @@
-# biodatawest_hackathon
-Python and R Code and documentation for the BioData West 2018 hackathon
+## Files
 
-### Files
+### Disease location (EFO to Uberon): disease_uberon_location.csv
+| Column name         | Description |
+| --------------------|-------------|
+| disease_id | disease identifier |
+| disease_location_id | UBERON location identifier |
+| disease_location_label | UBERON location corresponding name |
 
-```
-https://console.cloud.google.com/storage/browser/biodata-west-hackathon/version1/?project=open-targets
-```
- * Disease location (EFO to Uberon): disease_uberon_location.csv
- 	- disease_id: disease identifier
- 	- disease_location_id: UBERON location identifier
- 	- disease_location_label: UBERON location corresponding name
- * GTEx gene expression and disease relevance: gene_disease_gtex_tissue_expression.csv
+### GTEx gene expression and disease relevance: gene_disease_gtex_tissue_expression.csv
  	- entrez_id: Entrez gene identifier
 	- ensembl_gene_id: ENSEMBL gene identifier
 	- symbol: gene symbol
