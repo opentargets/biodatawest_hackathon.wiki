@@ -26,7 +26,9 @@ Filename: [gene_disease_gtex_tissue_expression.csv](https://storage.googleapis.c
 | max_fold_change | gene expression fold change (if mRNA expression in the indicated tissue for this gene is at least 5-fold above the median tissue and within 5-fold of the highest expression tissue) |
 | expression_score | normalised gene expression score for max_fold_change | 
 
- ### Gene information (including QTQ): gene_info_qtq.csv
+ ### Gene information (including QTQ): 
+
+Filename: [gene_info_qtq.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_info_qtq.csv)
 
 | Column name         | Description |
 | --------------------|-------------| 
