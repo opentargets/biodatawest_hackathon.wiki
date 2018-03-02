@@ -1,6 +1,9 @@
 ## Files
 
-### Disease location (EFO to Uberon): disease_uberon_location.csv
+### Disease location (EFO to Uberon)
+
+Filename: [disease_uberon_location.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/disease_uberon_location.csv)
+
 | Column name         | Description |
 | --------------------|-------------|
 | disease_id | disease identifier |
