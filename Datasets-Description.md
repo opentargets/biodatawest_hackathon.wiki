@@ -33,7 +33,15 @@
 | locus_group | group classification for this genomic locus |
 | go_id | Gene Ontology (GO)  term identifier |
 | go_label | Gene Ontology (GO) term name |
-|evidence_type,reported_count,protein_class,target_class,topology_type,target_location,ExAC_LoF,pc_mouse_gene_identity,GTEX_median_all_tissues,description | todo |
+|evidence_type ||
+|reported_count ||
+|protein_class ||
+|target_class ||
+|topology_type ||
+|target_location ||
+|ExAC_LoF ||
+|pc_mouse_gene_identity ||
+|GTEX_median_all_tissues,description | todo |
 
 
  * PharmaProjects gene indication pairs: Pprojects_drugs.csv
