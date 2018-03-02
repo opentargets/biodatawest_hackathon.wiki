@@ -1,6 +1,6 @@
 ## Files
 
-### Disease location (EFO to Uberon)
+### Disease tissue location (EFO to Uberon)
 
 Filename: [disease_uberon_location.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/disease_uberon_location.csv)
 
@@ -10,7 +10,10 @@ Filename: [disease_uberon_location.csv](https://storage.googleapis.com/biodata-w
 | disease_location_id | UBERON location identifier |
 | disease_location_label | UBERON location corresponding name |
 
-### GTEx gene expression and disease relevance: gene_disease_gtex_tissue_expression.csv
+### GTEx gene expression and disease relevance
+
+Filename: [gene_disease_gtex_tissue_expression.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_gtex_tissue_expression.csv.gz)
+
 | Column name         | Description |
 | --------------------|-------------| 
 | entrez_id |  Entrez gene identifier |
