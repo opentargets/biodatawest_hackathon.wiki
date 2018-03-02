@@ -61,7 +61,9 @@
 	- Suggested Dataset Utility (Training; Test; Neither):  For those TIP pairs reported as First Clinical Outcomes, we have chosen ~80% of these as "Training" and 20% as "Test", doing our best to balance the indications attempted by each.  Note that outcome data is very highly correlated (similar diseases are subsequently attempted with assets against a successfully treated disease), and so typical cross-validation schemes are not useful.
 	
  * Gene disease associations per datatype (with and without drugs): gene_disease_associations_datatype.csv, gene_disease_associations_datatype_nodrugs.csv
- * Gene disease associations per datasource (with and without ChEMBL scores):  gene_disease_associations_datasource_with_expression.csv
+## Gene disease associations per datasource
+
+Filename:  [gene_disease_associations_datasource_with_expression.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_associations_datasource_with_expression.csv)
  
 | Column name         | Description |
 | --------------------|-------------|
