@@ -8,16 +8,34 @@
 | disease_location_label | UBERON location corresponding name |
 
 ### GTEx gene expression and disease relevance: gene_disease_gtex_tissue_expression.csv
- 	- entrez_id: Entrez gene identifier
-	- ensembl_gene_id: ENSEMBL gene identifier
-	- symbol: gene symbol
-	- disease_id: disease identifier
-	- disease_label: disease name
-	- tissue_label: tissue name as described in GTEx
-	- source: GTEx version 6
-	- max_fold_change: gene expression fold change (if mRNA expression in the indicated tissue for this gene is at least 5-fold above the median tissue and within 5-fold of the highest expression tissue)
- * Gene symbol, Entrez Gene ID, Ensembl Gene ID, UniProt Protein ID, GO Annotations, Protein Class: gene_info.csv
- 
+| Column name         | Description |
+| --------------------|-------------| 
+| entrez_id |  Entrez gene identifier |
+| ensembl_gene_id | ENSEMBL gene identifier |
+| symbol | gene symbol |
+| disease_id | disease identifier |
+| disease_label | disease name |
+| tissue_label | tissue name as described in GTEx |
+| source | GTEx version 6 |
+| max_fold_change | gene expression fold change (if mRNA expression in the indicated tissue for this gene is at least 5-fold above the median tissue and within 5-fold of the highest expression tissue) |
+| expression_score | normalised gene expression score for max_fold_change | 
+
+ ### Gene information (including QTQ): gene_info_qtq.csv
+
+| Column name         | Description |
+| --------------------|-------------| 
+| symbol | gene symbol |
+| hgnc_id | HGNC official identifier |
+| entrez_id |  Entrez gene identifier |
+| ensembl_gene_id | ENSEMBL gene identifier |
+| uniprot_id | UniProt protein identifier (note that there can be several proteins for one gene) |
+| locus_type | type of this genomic locus |
+| locus_group | group classification for this genomic locus |
+| go_id | Gene Ontology (GO)  term identifier |
+| go_label | Gene Ontology (GO) term name |
+|evidence_type,reported_count,protein_class,target_class,topology_type,target_location,ExAC_LoF,pc_mouse_gene_identity,GTEX_median_all_tissues,description | todo |
+
+
  * PharmaProjects gene indication pairs: Pprojects_drugs.csv
  	- Note this data is interpreted from Pharmaprojects XML output (as of 5Aug2017) and cannot be kept in any form beyond the period of this workshop. Errors in interpretation may have occurred.
 	- Target_Indication: merge of Ensembl|EFO IDs 
