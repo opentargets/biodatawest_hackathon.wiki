@@ -72,7 +72,7 @@ Filename: [gene_info_qtq.csv](https://storage.googleapis.com/biodata-west-hackat
 	- Types of Assets (Selective; Non-Selective): Indicated whether the assets are reported by Pharamaprojects to be against a single target or multiple targets.
 	- Suggested Dataset Utility (Training; Test; Neither):  For those TIP pairs reported as First Clinical Outcomes, we have chosen ~80% of these as "Training" and 20% as "Test", doing our best to balance the indications attempted by each.  Note that outcome data is very highly correlated (similar diseases are subsequently attempted with assets against a successfully treated disease), and so typical cross-validation schemes are not useful.
 	
- * Gene disease associations per datatype 
+## Gene disease associations per datatype 
 
 Filename:  [gene_disease_associations_datatype_with_expression.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_associations_datatype_with_expression.csv)
  
