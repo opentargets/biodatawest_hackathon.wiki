@@ -33,15 +33,16 @@
 | locus_group | group classification for this genomic locus |
 | go_id | Gene Ontology (GO)  term identifier |
 | go_label | Gene Ontology (GO) term name |
-|evidence_type ||
-|reported_count ||
-|protein_class ||
-|target_class ||
-|topology_type ||
-|target_location ||
-|ExAC_LoF ||
-|pc_mouse_gene_identity ||
-|GTEX_median_all_tissues,description | todo |
+|evidence_type | evidence type according to GO (please refer to )|
+|reported_count | how many times this type of evidence has been reported (useful for replicability) |
+|protein_class | ChEMBL druggable genome classification of the protein |
+|target_class | QTQ target class |
+|topology_type | QTQ topology information |
+|target_location | Cellular location |
+|ExAC_LoF | Resilient to Loss of Function according to ExAC |
+|pc_mouse_gene_identity | todo |
+|GTEX_median_all_tissues | median expression across all GTEx tissues |
+|description | gene description |
 
 
  * PharmaProjects gene indication pairs: Pprojects_drugs.csv
