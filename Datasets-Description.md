@@ -72,7 +72,31 @@ Filename: [gene_info_qtq.csv](https://storage.googleapis.com/biodata-west-hackat
 	- Types of Assets (Selective; Non-Selective): Indicated whether the assets are reported by Pharamaprojects to be against a single target or multiple targets.
 	- Suggested Dataset Utility (Training; Test; Neither):  For those TIP pairs reported as First Clinical Outcomes, we have chosen ~80% of these as "Training" and 20% as "Test", doing our best to balance the indications attempted by each.  Note that outcome data is very highly correlated (similar diseases are subsequently attempted with assets against a successfully treated disease), and so typical cross-validation schemes are not useful.
 	
- * Gene disease associations per datatype (with and without drugs): gene_disease_associations_datatype.csv, gene_disease_associations_datatype_nodrugs.csv
+ * Gene disease associations per datatype 
+
+Filename:  [gene_disease_associations_datatype_with_expression.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_associations_datatype_with_expression.csv)
+ 
+| Column name         | Description |
+| --------------------|-------------|
+| entrez_id           | Entrez gene identifier |
+| ensembl_gene_id     | Ensembl gene identifier |
+| symbol              | gene symbol |
+| disease_id          | disease identifier |
+| disease_label       | disease name |
+| direct_association  | Is the association drawn from a direct evidence or propagated based on the disease classification? |
+| overall_score       | overall score of the association (aggregate the others) |
+| genetic_association   | genetic association score
+| somatic_mutation | somatic mutation score (from all somatic datasources)|
+| known_drug | Clinical trial score based on ChEMBL evidence |
+| rna_expression | mRNA differential expression score |
+| affected_pathway | Affected pathways score (combines Reactome and SlapEnrich) |
+| animal_model | Animal model score based on Phenodigm |
+| literature | Europe PMC score |
+| tissue_label| Relevant tissue name when known |
+| source| GTEx v6 |
+| max_fold_change| gene expression fold change (if mRNA expression in the indicated tissue for this gene is at least 5-fold above the median tissue and within 5-fold of the highest expression tissue) |
+| expression_score | normalised gene expression score for max_fold_change | 
+
 ## Gene disease associations per datasource
 
 Filename:  [gene_disease_associations_datasource_with_expression.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_associations_datasource_with_expression.csv)
