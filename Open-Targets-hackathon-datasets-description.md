@@ -22,7 +22,9 @@ For instance, the following rows:
 41,EFO_0003760,UBERON_0000955,brain
 42,EFO_1000310,UBERON_0000160,intestine
 ```
-
+corresponds to 
+* central nervous system cyst (EFO_0003760) located in the brain
+* Juvenile Polyp (EFO_1000310) located in the intestine
 
 ### GTEx gene expression and disease relevance
 
