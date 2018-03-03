@@ -1,10 +1,8 @@
-## Files
-
-### All in one Excel Workbook
+## All in one Excel Workbook
 
 TODO
 
-### Disease tissue location (EFO to Uberon)
+## Disease tissue location (EFO to Uberon)
 
 Filename: [disease_uberon_location.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/disease_uberon_location.csv)
 
@@ -28,7 +26,7 @@ corresponds to
 
 You can use the anatomical location feature in your prediction method. 
 
-### GTEx gene expression and disease relevance
+## GTEx gene expression and disease relevance
 
 Filename: [gene_disease_gtex_tissue_expression.csv.gz](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_gtex_tissue_expression.csv.gz)
 
@@ -63,7 +61,7 @@ We can double-check that on the [Open Targets portal](http://www.targetvalidatio
 
 ![MUC7 RNA expression](https://github.com/opentargets/biodatawest_hackathon/raw/master/resources/MUC7_RNA_expression.png)
 
- ### Gene information (including QTQ): 
+## Gene information (including QTQ): 
 
 Filename: [gene_info_qtq.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_info_qtq.csv)
 
@@ -92,8 +90,7 @@ It contains the symbol, identifiers (gene locus and protein), type (e.g. protein
 |GTEX_median_all_tissues | median expression across all GTEx tissues |
 |description | gene description |
 
-
- ### PharmaProjects gene indication pairs
+## PharmaProjects gene-indication pairs
 
 Filename: [Pprojects_drugs_TTlabel.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/Pprojects_drugs_TTlabel.csv)
  
@@ -113,10 +110,15 @@ Note this data is interpreted from Pharmaprojects XML output (as of 5Aug2017) an
 | Types of Assets (Selective; Non-Selective) | Indicated whether the assets are reported by Pharamaprojects to be against a single target or multiple targets |
 | Suggested Dataset Utility (Training; Test; Neither) | For those TIP pairs reported as First Clinical Outcomes, we have chosen ~80% of these as "Training" and 20% as "Test", doing our best to balance the indications attempted by each.  Note that outcome data is very highly correlated (similar diseases are subsequently attempted with assets against a successfully treated disease), and so typical cross-validation schemes are not useful |
 	
-## Gene disease associations per datatype 
+## Open Targets gene-disease associations per datatype 
 
 Filename:  [gene_disease_associations_datatype_with_expression.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_associations_datatype_with_expression.csv)
- 
+
+This file is a dump of the Open Targets database summarising all the gene-disease associations per type of evidence (genetics, somatic mutations, transcriptomic studies, clinical trials, affected pathways, disease relevant animal model, text-mining).
+
+For convenience, we have added the GTEx specific expression when known.
+
+
 | Column name         | Description |
 | --------------------|-------------|
 | entrez_id           | Entrez gene identifier |
