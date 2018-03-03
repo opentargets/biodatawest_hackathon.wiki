@@ -67,6 +67,9 @@ We can double-check that on the [Open Targets portal](http://www.targetvalidatio
 
 Filename: [gene_info_qtq.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_info_qtq.csv)
 
+All the gene features you might need to build your prediction model are stored in this file. 
+It contains the symbol, identifiers (gene locus and protein), type (e.g. protein-coding or not), cellular location, protein class) of the genes as well as their Gene Ontology annotations.
+
 | Column name         | Description |
 | --------------------|-------------| 
 | symbol | gene symbol |
@@ -90,20 +93,25 @@ Filename: [gene_info_qtq.csv](https://storage.googleapis.com/biodata-west-hackat
 |description | gene description |
 
 
- * PharmaProjects gene indication pairs: Pprojects_drugs.csv
- 	- Note this data is interpreted from Pharmaprojects XML output (as of 5Aug2017) and cannot be kept in any form beyond the period of this workshop. Errors in interpretation may have occurred.
-	- Target_Indication: merge of Ensembl|EFO IDs 
-	- Ensembl ID: target identifier (ENSEMBL)
-	- EFO_ID: disease identifier (EFO)
-	- EntrezGeneID: target identifier (EntrezGene)
-	- MeSH_ID: disease identifier (Medical Subject Heading)
-	- Disease Type: Neoplasm (cancer) or Non-Neoplasm
-	- Clinical Label_PP (Succeeded; Clinical Failure; In Progress Clinical): Indicates the best reported outcome for any asset for this target-indication pair. 
-	- Furthest Phase: Indicates the furthest reported phase for any asset for this target-indication pair. This includes assets reported as In Progress Clinical.
-	- Therapeutic Direction (Activator; Inhibitor; Mixed/Unknown): Indicates the collective nature of the assets if >90% are in the same direction.
-	- Indication with First Clinical Outcome of Target (Y;N): Indicates whether the indication was the first one with a reported clinical outcome for the indicated target.
-	- Types of Assets (Selective; Non-Selective): Indicated whether the assets are reported by Pharamaprojects to be against a single target or multiple targets.
-	- Suggested Dataset Utility (Training; Test; Neither):  For those TIP pairs reported as First Clinical Outcomes, we have chosen ~80% of these as "Training" and 20% as "Test", doing our best to balance the indications attempted by each.  Note that outcome data is very highly correlated (similar diseases are subsequently attempted with assets against a successfully treated disease), and so typical cross-validation schemes are not useful.
+ ### PharmaProjects gene indication pairs
+
+Filename: [Pprojects_drugs_TTlabel.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/Pprojects_drugs_TTlabel.csv)
+ 
+Note this data is interpreted from Pharmaprojects XML output (as of 5Aug2017) and cannot be kept in any form beyond the period of this workshop. Errors in interpretation may have occurred.
+
+| Column name         | Description |
+| --------------------|-------------| 
+| Ensembl ID | target identifier (ENSEMBL) |
+| EFO_ID | disease identifier (EFO) |
+| EntrezGeneID | target identifier (EntrezGene) |
+| MeSH_ID | disease identifier (Medical Subject Heading) |
+| Disease Type | Neoplasm (cancer) or Non-Neoplasm |
+| Clinical Label_PP (Succeeded; Clinical Failure; In Progress Clinical) | Indicates the best reported outcome for any asset for this target-indication pair |
+| Furthest Phase | Indicates the furthest reported phase for any asset for this target-indication pair. This includes assets reported as In Progress Clinical |
+| Therapeutic Direction (Activator; Inhibitor; Mixed/Unknown) | Indicates the collective nature of the assets if >90% are in the same direction |
+| Indication with First Clinical Outcome of Target (Y;N) | Indicates whether the indication was the first one with a reported clinical outcome for the indicated target |
+| Types of Assets (Selective; Non-Selective) | Indicated whether the assets are reported by Pharamaprojects to be against a single target or multiple targets |
+| Suggested Dataset Utility (Training; Test; Neither) | For those TIP pairs reported as First Clinical Outcomes, we have chosen ~80% of these as "Training" and 20% as "Test", doing our best to balance the indications attempted by each.  Note that outcome data is very highly correlated (similar diseases are subsequently attempted with assets against a successfully treated disease), and so typical cross-validation schemes are not useful |
 	
 ## Gene disease associations per datatype 
 
