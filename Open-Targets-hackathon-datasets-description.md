@@ -8,7 +8,7 @@ TODO
 
 Filename: [disease_uberon_location.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/disease_uberon_location.csv)
 
-Open Targets integrates disease, phenotypes and anatomical information using controlled vocabularies organised in ontologies. The [Experimental Factor Ontology (EFO)](https://www.ebi.ac.uk/efo/) developed and maintained at EMBL-EBI is used extensively in Open Targets to annotate the evidence linking a gene to a disease, GWAS trait or phenotype. EFO contains information about the relevant tissue for a disease too. In this case, tissues are annotated using the [Uberon](http://uberon.github.io/) cross-species ontology which covers anatomical structures. The following file is an index of disease and the 'location' of the disease in a tissue.
+Open Targets integrates disease, phenotype and anatomical information using controlled vocabularies organised in ontologies. The [Experimental Factor Ontology (EFO)](https://www.ebi.ac.uk/efo/) developed and maintained at EMBL-EBI is used extensively in Open Targets to annotate the evidence linking a gene to a disease, GWAS trait or phenotype. EFO contains information about the relevant tissue for a disease too. In this case, tissues are annotated using the [Uberon](http://uberon.github.io/) cross-species ontology which covers anatomical structures. The following file is an index of disease and the 'location' of the disease in a tissue.
 
 
 | Column name         | Description |
@@ -30,13 +30,13 @@ You can use the anatomical location feature in your prediction method.
 
 ### GTEx gene expression and disease relevance
 
-Filename: [gene_disease_gtex_tissue_expression.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_gtex_tissue_expression.csv.gz)
+Filename: [gene_disease_gtex_tissue_expression.csv.gz](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_gtex_tissue_expression.csv.gz)
 
-This compressed file contains a connection between 2 important piece of information to build the prediction model:
-*  A) The relevant tissue for a disease from a systematic mining of the scientific literature (see [this scientific report by V. Kumar and colleagues at GSK](https://www.nature.com/articles/srep36205))
+This compressed file contains the relation between 2 important pieces of information to build the prediction model:
+*  A) The relevant tissue for a disease from a systematic mining of the scientific literature (see [this scientific report by Vinod Kumar and colleagues at GSK](https://www.nature.com/articles/srep36205))
 * B) The genes specifically expressed in the disease-affected tissue
 
-Hence, it's possible to combine the tissue and expression in your model to assessif successful drug targets are also expressed at the protein-level.
+Hence, it's possible to combine the tissue and expression in your model to assess if successful drug targets are also expressed at the protein-level.
 
 | Column name         | Description |
 | --------------------|-------------| 
@@ -49,6 +49,19 @@ Hence, it's possible to combine the tissue and expression in your model to asses
 | source | GTEx version 6 |
 | max_fold_change | gene expression fold change (if mRNA expression in the indicated tissue for this gene is at least 5-fold above the median tissue and within 5-fold of the highest expression tissue) |
 | expression_score | normalised gene expression score for max_fold_change | 
+
+In the example below, the gene MUC7 is specifically expressed in the Salivary Gland.
+```shell
+gunzip -c gene_disease_gtex_tissue_expression.csv.gz | head -5
+0,entrez_id,ensembl_gene_id,symbol,disease_id,disease_label,tissue_label,source,max_fold_change,expression_score
+0,4589,ENSG00000171195,MUC7,EFO_0007383,Mumps virus infectious disease,Minor Salivary Gland,GTExv6,57385.21,0.99
+1,4589,ENSG00000171195,MUC7,EFO_1000384,Mixed Tumor of the Salivary Gland,Minor Salivary Gland,GTExv6,57385.21,0.99
+2,4589,ENSG00000171195,MUC7,EFO_0003826,salivary gland neoplasm,Minor Salivary Gland,GTExv6,57385.21,0.99
+3,4589,ENSG00000171195,MUC7,EFO_1000344,Major Salivary Gland Carcinoma,Minor Salivary Gland,GTExv6,57385.21,0.99
+```
+We can double-check that on the [GTEx portal](https://www.gtexportal.org/home/gene/MUC7):
+
+
 
  ### Gene information (including QTQ): 
 
