@@ -26,9 +26,17 @@ corresponds to
 * central nervous system cyst (EFO_0003760) located in the brain
 * Juvenile Polyp (EFO_1000310) located in the intestine
 
+You can use the anatomical location feature in your prediction method. 
+
 ### GTEx gene expression and disease relevance
 
 Filename: [gene_disease_gtex_tissue_expression.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_gtex_tissue_expression.csv.gz)
+
+This compressed file contains a connection between 2 important piece of information to build the prediction model:
+*  A) The relevant tissue for a disease from a systematic mining of the scientific literature (see [this scientific report by V. Kumar and colleagues at GSK](https://www.nature.com/articles/srep36205))
+* B) The genes specifically expressed in the disease-affected tissue
+
+Hence, it's possible to combine the tissue and expression in your model to assessif successful drug targets are also expressed at the protein-level.
 
 | Column name         | Description |
 | --------------------|-------------| 
