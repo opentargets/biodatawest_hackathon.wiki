@@ -59,9 +59,9 @@ gunzip -c gene_disease_gtex_tissue_expression.csv.gz | head -5
 2,4589,ENSG00000171195,MUC7,EFO_0003826,salivary gland neoplasm,Minor Salivary Gland,GTExv6,57385.21,0.99
 3,4589,ENSG00000171195,MUC7,EFO_1000344,Major Salivary Gland Carcinoma,Minor Salivary Gland,GTExv6,57385.21,0.99
 ```
-We can double-check that on the [GTEx portal](https://www.gtexportal.org/home/gene/MUC7):
+We can double-check that on the [Open Targets portal](http://www.targetvalidation.org/target/ENSG00000171195):
 
-
+![MUC7 RNA expression](https://github.com/opentargets/biodatawest_hackathon/raw/master/resources/MUC7_RNA_expression.png)
 
  ### Gene information (including QTQ): 
 
