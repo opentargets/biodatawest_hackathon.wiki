@@ -73,7 +73,7 @@ ENSG00000138663-Orphanet_217607,51138.0,ENSG00000138663,COPS4,Orphanet_217607,Fa
 
 Filename:  [gene_disease_associations_datasources_with_expression.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_associations_datasource_with_expression.csv)
 
-Number of rows x columns: ** 2304670 rows x 28 columns **
+Number of rows x columns: **2304670 rows x 28 columns**
 
 | Column name         | Description |
 | --------------------|-------------|
