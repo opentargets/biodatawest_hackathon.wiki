@@ -98,9 +98,10 @@ Note this data is interpreted from Pharmaprojects XML output (as of 5Aug2017) an
 
 | Column name         | Description |
 | --------------------|-------------| 
-| Ensembl ID | target identifier (ENSEMBL) |
-| EFO_ID | disease identifier (EFO) |
-| EntrezGeneID | target identifier (EntrezGene) |
+| target_indication | Target indication pair |
+| ensembl_gene_id | target identifier (ENSEMBL) |
+| disease_id | disease identifier (EFO) |
+| entrez_id | target identifier (EntrezGene) |
 | MeSH_ID | disease identifier (Medical Subject Heading) |
 | Disease Type | Neoplasm (cancer) or Non-Neoplasm |
 | Clinical Label_PP (Succeeded; Clinical Failure; In Progress Clinical) | Indicates the best reported outcome for any asset for this target-indication pair |
