@@ -67,7 +67,7 @@ head -10 gene_disease_associations_datatype_with_expression.csv
 
 ## Gene disease associations per datasource
 
-Filename:  [gene_disease_associations_datasource_with_expression.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_associations_datasource_with_expression.csv)
+Filename:  [gene_disease_associations_datasources_with_expression.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_associations_datasource_with_expression.csv)
  
 | Column name         | Description |
 | --------------------|-------------|
