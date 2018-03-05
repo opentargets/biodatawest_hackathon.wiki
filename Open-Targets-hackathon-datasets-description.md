@@ -3,8 +3,9 @@
 ## PharmaProjects gene-indication pairs
 
 Filename: [Pprojects_drugs_TTlabel.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/Pprojects_drugs_TTlabel.csv)
+Number of rows (including header): **14549**
  
-Note this data is interpreted from Pharmaprojects XML output (as of 5Aug2017) and cannot be kept in any form beyond the period of this workshop. Errors in interpretation may have occurred.
+**Note this data is interpreted from Pharmaprojects XML output (as of 5Aug2017) and cannot be kept in any form beyond the period of this workshop. Errors in interpretation may have occurred.**
 
 | Column name         | Description |
 | --------------------|-------------| 
@@ -24,6 +25,7 @@ Note this data is interpreted from Pharmaprojects XML output (as of 5Aug2017) an
 ## Open Targets gene-disease associations per datatype 
 
 Filename:  [gene_disease_associations_datatypes_with_expression.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_associations_datatypes_with_expression.csv)
+Number of rows x columns: **2304670 rows x 18 columns**
 
 This file is a dump of the Open Targets database summarising all the gene-disease associations per type of evidence (genetics, somatic mutations, transcriptomic studies, clinical trials, affected pathways, disease relevant animal model, text-mining).
 
@@ -68,7 +70,8 @@ head -10 gene_disease_associations_datatype_with_expression.csv
 ## Gene disease associations per datasource
 
 Filename:  [gene_disease_associations_datasources_with_expression.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_associations_datasource_with_expression.csv)
- 
+Number of rows x columns: ** 2304670 rows x 28 columns **
+
 | Column name         | Description |
 | --------------------|-------------|
 | key                 | target-disease pair |
