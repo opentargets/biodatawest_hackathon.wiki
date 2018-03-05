@@ -3,6 +3,7 @@
 ## PharmaProjects gene-indication pairs
 
 Filename: [Pprojects_drugs_TTlabel.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/Pprojects_drugs_TTlabel.csv)
+
 Number of rows (including header): **14549**
  
 **Note this data is interpreted from Pharmaprojects XML output (as of 5Aug2017) and cannot be kept in any form beyond the period of this workshop. Errors in interpretation may have occurred.**
@@ -25,6 +26,7 @@ Number of rows (including header): **14549**
 ## Open Targets gene-disease associations per datatype 
 
 Filename:  [gene_disease_associations_datatypes_with_expression.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_associations_datatypes_with_expression.csv)
+
 Number of rows x columns: **2304670 rows x 18 columns**
 
 This file is a dump of the Open Targets database summarising all the gene-disease associations per type of evidence (genetics, somatic mutations, transcriptomic studies, clinical trials, affected pathways, disease relevant animal model, text-mining).
@@ -54,22 +56,23 @@ For convenience, we have added the GTEx specific expression when known.
 | expression_score | normalised gene expression score for max_fold_change | 
 
 ```shell
-head -10 gene_disease_associations_datatype_with_expression.csv
-,entrez_id,ensembl_gene_id,symbol,disease_id,disease_label,direct_association,overall_score,genetic_association,somatic_mutation,known_drug,rna_expression,affected_pathway,animal_model,literature,tissue_label,source,max_fold_change,expression_score
-0,11162.0,ENSG00000170917,NUDT6,EFO_0002427,myeloid neoplasm,False,1.37716e-05,0.0,0.0,0.0,1.37716e-05,0.0,0.0,0.0,Unspecified,Unspecified,0.0,0
-1,23049.0,ENSG00000157106,SMG1,EFO_0000405,digestive system disease,False,0.0810675861111,0.0,0.0,0.0,0.0,0.0,0.0,0.0810675861111,Unspecified,Unspecified,0.0,0
-2,11162.0,ENSG00000170917,NUDT6,EFO_1000478,Pituitary Gland Adenoma,True,0.011032,0.0,0.0,0.0,0.0,0.0,0.0,0.011032,Unspecified,Unspecified,0.0,0
-3,54498.0,ENSG00000088826,SMOX,Orphanet_586,Cystic fibrosis,True,0.0319529549508,0.0,0.0,0.0,0.0,0.0,0.0,0.0319529549508,Unspecified,Unspecified,0.0,0
-4,11162.0,ENSG00000170917,NUDT6,EFO_1000018,bladder disease,False,0.02772,0.0,0.0,0.0,0.0,0.0,0.0,0.02772,Unspecified,Unspecified,0.0,0
-5,4521.0,ENSG00000106268,NUDT1,EFO_0001071,lung carcinoma,True,0.157592774405,0.0,0.0,0.0,0.0,0.0,0.0,0.157592774405,Unspecified,Unspecified,0.0,0
-6,1468.0,ENSG00000183048,SLC25A10,HP_0003110,Abnormality of urine homeostasis,False,0.020039,0.0,0.0,0.0,0.0,0.0,0.0,0.020039,Unspecified,Unspecified,0.0,0
-7,64710.0,ENSG00000069275,NUCKS1,EFO_0000311,cancer,True,0.123851540634,0.00020651795,0.0,0.0,1.903e-06,0.0,0.0,0.123799699702,Unspecified,Unspecified,0.0,0
-8,4914.0,ENSG00000198400,NTRK1,EFO_0004220,Chronic Hepatitis C infection,True,0.014578,0.0,0.0,0.0,0.0,0.0,0.0,0.014578,Unspecified,Unspecified,0.0,0
+head -10 gene_disease_associations_datatypes_with_expression.csv
+key,entrez_id,ensembl_gene_id,symbol,disease_id,disease_label,therapeutic_area,genetic_association,somatic_mutation,known_drug,rna_expression,affected_pathway,animal_model,literature,tissue_label,source,max_fold_change,expression_score
+ENSG00000167113-Orphanet_183616,51117.0,ENSG00000167113,COQ4,Orphanet_183616,Genetic neuro-ophthalmological disease,eye disease; genetic disorder,1.0,1.0,0.0,0.0,0.0,0.0,0.0,Unspecified,Unspecified,0.0,0.0
+ENSG00000173085-EFO_0000249,27235.0,ENSG00000173085,COQ2,EFO_0000249,Alzheimers disease,nervous system disease,0.014184,0.0,0.0,0.0,0.0,0.0,0.0,Unspecified,Unspecified,0.0,0.0
+ENSG00000198612-EFO_0004512,10920.0,ENSG00000198612,COPS8,EFO_0004512,bone measurement,measurement,0.0241172844,0.0241172844,0.0,0.0,0.0,0.0,0.0,Unspecified,Unspecified,0.0,0.0
+ENSG00000181789-Orphanet_101987,22820.0,ENSG00000181789,COPG1,Orphanet_101987,Constitutional neutropenia,immune system disease; genetic disorder,0.14474,0.0,0.0,0.0,0.0,0.0,0.14474,Unspecified,Unspecified,0.0,0.0
+ENSG00000119723-Orphanet_50,51004.0,ENSG00000119723,COQ6,Orphanet_50,Aicardi syndrome,eye disease; genetic disorder,0.1155,0.0,0.0,0.0,0.0,0.0,0.1155,Unspecified,Unspecified,0.0,0.0
+ENSG00000138663-Orphanet_71862,51138.0,ENSG00000138663,COPS4,Orphanet_71862,Retinal dystrophy,eye disease; genetic disorder,0.132368888889,0.0,0.0,0.0,0.0,0.0,0.132368888889,Unspecified,Unspecified,0.0,0.0
+ENSG00000121022-HP_0000118,10987.0,ENSG00000121022,COPS5,HP_0000118,Phenotypic abnormality,phenotype,0.0478056991922,0.0,0.0,0.0,0.0,0.0,0.0,Unspecified,Unspecified,0.0,0.0
+ENSG00000181789-EFO_0000400,22820.0,ENSG00000181789,COPG1,EFO_0000400,diabetes mellitus,metabolic disease,0.08116,0.0,0.0,0.0,0.0,0.0,0.08116,Unspecified,Unspecified,0.0,0.0
+ENSG00000138663-Orphanet_217607,51138.0,ENSG00000138663,COPS4,Orphanet_217607,Familial dilated cardiomyopathy,genetic disorder; cardiovascular disease,0.09196,0.0,0.0,0.0,0.0,0.0,0.09196,Unspecified,Unspecified,0.0,0.0
 ```
 
 ## Gene disease associations per datasource
 
 Filename:  [gene_disease_associations_datasources_with_expression.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_associations_datasource_with_expression.csv)
+
 Number of rows x columns: ** 2304670 rows x 28 columns **
 
 | Column name         | Description |
@@ -103,6 +106,20 @@ Number of rows x columns: ** 2304670 rows x 28 columns **
 | source| GTEx v6 |
 | max_fold_change| gene expression fold change (if mRNA expression in the indicated tissue for this gene is at least 5-fold above the median tissue and within 5-fold of the highest expression tissue) |
 | expression_score | normalised gene expression score for max_fold_change | 
+
+```shell
+head -10 gene_disease_associations_datasources_with_expression.csv
+key,entrez_id,ensembl_gene_id,symbol,disease_id,disease_label,therapeutic_area,expression_atlas,uniprot,gwas_catalog,phewas_catalog,eva,uniprot_literature,genomics_england,gene2phenotype,reactome,slapenrich,phenodigm,cancer_gene_census,eva_somatic,uniprot_somatic,intogen,chembl,europepmc,tissue_label,source,max_fold_change,expression_score
+ENSG00000167113-Orphanet_183616,51117.0,ENSG00000167113,COQ4,Orphanet_183616,Genetic neuro-ophthalmological disease,eye disease; genetic disorder,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Unspecified,Unspecified,0.0,0.0
+ENSG00000173085-EFO_0000249,27235.0,ENSG00000173085,COQ2,EFO_0000249,Alzheimers disease,nervous system disease,0.014184,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Unspecified,Unspecified,0.0,0.0
+ENSG00000198612-EFO_0004512,10920.0,ENSG00000198612,COPS8,EFO_0004512,bone measurement,measurement,0.0241172844,0.0,0.0,0.0241172844,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Unspecified,Unspecified,0.0,0.0
+ENSG00000181789-Orphanet_101987,22820.0,ENSG00000181789,COPG1,Orphanet_101987,Constitutional neutropenia,immune system disease; genetic disorder,0.14474,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.14474,0.0,0.0,0.0,0.0,0.0,Unspecified,Unspecified,0.0,0.0
+ENSG00000119723-Orphanet_50,51004.0,ENSG00000119723,COQ6,Orphanet_50,Aicardi syndrome,eye disease; genetic disorder,0.1155,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1155,0.0,0.0,0.0,0.0,0.0,Unspecified,Unspecified,0.0,0.0
+ENSG00000138663-Orphanet_71862,51138.0,ENSG00000138663,COPS4,Orphanet_71862,Retinal dystrophy,eye disease; genetic disorder,0.132368888889,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.132368888889,0.0,0.0,0.0,0.0,0.0,Unspecified,Unspecified,0.0,0.0
+ENSG00000121022-HP_0000118,10987.0,ENSG00000121022,COPS5,HP_0000118,Phenotypic abnormality,phenotype,0.0478056991922,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Unspecified,Unspecified,0.0,0.0
+ENSG00000181789-EFO_0000400,22820.0,ENSG00000181789,COPG1,EFO_0000400,diabetes mellitus,metabolic disease,0.08116,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.08116,0.0,0.0,0.0,0.0,0.0,Unspecified,Unspecified,0.0,0.0
+ENSG00000138663-Orphanet_217607,51138.0,ENSG00000138663,COPS4,Orphanet_217607,Familial dilated cardiomyopathy,genetic disorder; cardiovascular disease,0.09196,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.09196,0.0,0.0,0.0,0.0,0.0,Unspecified,Unspecified,0.0,0.0
+```
 
 # Supplementary files for prediction methods
 
