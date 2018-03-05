@@ -61,7 +61,7 @@ We can double-check that on the [Open Targets portal](http://www.targetvalidatio
 
 ![MUC7 RNA expression](https://github.com/opentargets/biodatawest_hackathon/raw/master/resources/MUC7_RNA_expression.png)
 
-## Gene information (including QTQ): 
+## Supplementary gene information: 
 
 Filename: [gene_info_qtq.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_info_qtq.csv)
 
