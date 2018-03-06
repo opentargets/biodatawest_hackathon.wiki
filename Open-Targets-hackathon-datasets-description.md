@@ -4,9 +4,9 @@ Add an index of the files that are available and what are they for
 
 ## Combined Open Targets and PharmaProjects gene-indication pairs
 
-Filename: [TODO](TODO)
+Filename: [OpenTargets_Pprojects_drugs_TTlabel.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/OpenTargets_Pprojects_drugs_TTlabel.csv)
 
-Number of rows (including header): **TBD**
+Number of rows (including header): **8,183**
 
 This data set is subject to the following terms and conditions. By downloading these data from this site, you agree to these terms.
 
