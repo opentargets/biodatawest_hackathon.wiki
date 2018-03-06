@@ -2,6 +2,12 @@
 
 Add an index of the files that are available and what are they for
 
+## Combined Open Targets and PharmaProjects gene-indication pairs
+
+Filename: [TODO](TODO)
+
+Number of rows (including header): **TBD**
+
 ## PharmaProjects gene-indication pairs
 
 Filename: [Pprojects_drugs_TTlabel.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/Pprojects_drugs_TTlabel.csv)
@@ -41,7 +47,7 @@ For convenience, we have added the GTEx specific expression when known.
 
 | Column name         | Description |
 | --------------------|-------------|
-| key                 | target-disease pair |
+| target_indication   | target-disease pair |
 | entrez_id           | Entrez gene identifier |
 | ensembl_gene_id     | Ensembl gene identifier |
 | symbol              | gene symbol |
@@ -83,7 +89,7 @@ Number of rows x columns: **2,304,670 rows x 28 columns**
 
 | Column name         | Description |
 | --------------------|-------------|
-| key                 | target-disease pair |
+| target_indication   | target-disease pair |
 | entrez_id           | Entrez gene identifier |
 | ensembl_gene_id     | Ensembl gene identifier |
 | symbol              | gene symbol |
