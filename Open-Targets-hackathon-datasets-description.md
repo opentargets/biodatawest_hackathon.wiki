@@ -43,7 +43,7 @@ Number of rows (including header): **14,549**
 
 Filename:  [gene_disease_associations_datatypes_with_expression.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_associations_datatypes_with_expression.csv)
 
-Number of rows x columns: **2,304,670 rows x 18 columns**
+Number of rows x columns: **2,304,670 rows x 20 columns**
 
 This file is a dump of the Open Targets database summarising all the gene-disease associations per type of evidence (genetics, somatic mutations, transcriptomic studies, clinical trials, affected pathways, disease relevant animal model, text-mining).
 
@@ -56,7 +56,8 @@ For convenience, we have added the GTEx specific expression when known.
 | ensembl_gene_id     | Ensembl gene identifier |
 | symbol              | gene symbol |
 | disease_id          | disease identifier |
-| disease_label       | disease name |
+| disease_label       | disease/GWAS trait/phenotype name |
+| therapeutic_area    | therapeutic area for this disease/trait/phenotype, e.g., metabolic disease; genetic disorder |
 | is_direct  | Is the association drawn from a direct evidence or propagated based on the disease classification? |
 | overall_score       | overall score of the association (aggregate the others) |
 | genetic_association   | genetic association score
@@ -89,7 +90,7 @@ ENSG00000138663-Orphanet_217607,51138.0,ENSG00000138663,COPS4,Orphanet_217607,Fa
 
 Filename:  [gene_disease_associations_datasources_with_expression.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_associations_datasource_with_expression.csv)
 
-Number of rows x columns: **2,304,670 rows x 28 columns**
+Number of rows x columns: **2,304,670 rows x 30 columns**
 
 | Column name         | Description |
 | --------------------|-------------|
@@ -98,8 +99,9 @@ Number of rows x columns: **2,304,670 rows x 28 columns**
 | ensembl_gene_id     | Ensembl gene identifier |
 | symbol              | gene symbol |
 | disease_id          | disease identifier |
-| disease_label       | disease name |
-| is_direct  | Is the association drawn from a direct evidence or propagated based on the disease classification? |
+| disease_label       | disease/GWAS trait/phenotype |
+| therapeutic_area    | therapeutic area for this disease/trait/phenotype, e.g., metabolic disease; genetic disorder |
+| is_direct  | Is the association drawn from a direct evidence or propagated based on the disease classification?|
 | overall_score       | overall score of the association (aggregate the others) |
 | expression_atlas    | Expression Atlas association score
 | uniprot             | UniProt genetic score |
