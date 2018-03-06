@@ -1,6 +1,9 @@
 # Open Targets and PharmaProjects gene-indication pairs
 
-Add an index of the files that are available and what are they for
+## Index of files 
+
+* Combined Open Targets and PharmaProjects gene-indication pairs: Filename: [OpenTargets_Pprojects_drugs_TTlabel.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/OpenTargets_Pprojects_drugs_TTlabel.csv)
+* PharmaProjects gene-indication pairs Filename: [Pprojects_drugs_TTlabel.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/Pprojects_drugs_TTlabel.csv)
 
 ## Combined Open Targets and PharmaProjects gene-indication pairs
 
