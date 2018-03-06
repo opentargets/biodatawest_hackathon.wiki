@@ -1,5 +1,7 @@
 # Open Targets and PharmaProjects gene-indication pairs
 
+Add an index of the files that are available and what are they for
+
 ## PharmaProjects gene-indication pairs
 
 Filename: [Pprojects_drugs_TTlabel.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/Pprojects_drugs_TTlabel.csv)
